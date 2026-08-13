@@ -1,6 +1,5 @@
 # AlphaZero Chess — From Paper to Playable System
 
-[![Tests](https://github.com/VladMihaiNechita/AlphaZero-Chess/actions/workflows/tests.yml/badge.svg)](https://github.com/VladMihaiNechita/AlphaZero-Chess/actions/workflows/tests.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.9%2B-ee4c2c.svg)](https://pytorch.org/)
 
@@ -275,8 +274,6 @@ The suite covers:
 - network shapes, initialization, evaluator masking, and strict checkpoints;
 - replay serialization, target construction, loss terms, and optimizer steps;
 - self-play sampling, draw caps, and cancellation behavior.
-
-GitHub Actions runs the same suite on every push and pull request.
 
 ## Repository structure
 
